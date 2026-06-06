@@ -15,7 +15,11 @@ _A detailed guide can be found here: [https://github.com/NuVotifier/NuVotifier/w
 If the default (tcp) port (8192) is open, you wouldn't need to change it. The voting site of your preference, if they are using the legacy Votifier api, which most do, after creating a server to set up a Votifier, asks the following things: The public key, found in `plugins/(Nu)Votifier/rsa/public.key`, the port found in the NuVotifier config (default 8192), and the server IP, used to connect to the server.
 
 # Configure ChamoParty
-After setting up your Votifier, to configure ChamoParty to your needs, such as a SQL database, go to the config.yml (found in `plugins/ChamoParty/config.yml`). Set up the rewards when they vote (`rewards.(reward number)`) with the following syntax:<br>
+After setting up your Votifier, to configure ChamoParty to your needs, such as a SQL database, go to the config.yml (found in `plugins/ChamoParty/config.yml`). 
+
+
+## Vote Rewards
+Set up the rewards when they vote (`rewards.(reward number)`) with the following syntax:<br>
 ``` YAML
 rewards:
   1:
@@ -27,6 +31,36 @@ rewards:
     broadcast:
       - "<white>%player% <gray>just won <green>$100" # A message to broadcast to the entire server
 #     - "More broadcasting, please!"
+```
+
+## VoteParty
+The actual vote party. There isn't a lot to go through, and here is an example:
+``` YAML
+party:
+  # The amount of votes needed
+  votes_needed: 50
+
+  # The command that will be executed when the number of votes is reached for each online players
+  global_commands:
+    - "eco give %player% 100"
+
+  # This command will be executed in the console, you cannot specify a player here
+  commands:
+    - "eco give * 0.0000000009"
+  # Sound to be played after Vote Party is triggered.
+  # Sound: <SOUND>:<VOLUME>:<PITCH> - Name of the sound to play. A list of available sounds is found here: https://docs.andre601.ch/Spigot-Sounds/sounds/1.21.x/1.21.4/
+  Sound: UI_TOAST_CHALLENGE_COMPLETE:1:2
+
+  # Rewards that the player can get randomly
+  rewards:
+    1:
+      percent: 50
+      commands:
+        - "give %player% minecraft:diamond 1"
+    2:
+      percent: 50
+      commands:
+        - "cr give %player% test"
 ```
 
 
