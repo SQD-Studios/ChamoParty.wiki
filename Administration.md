@@ -1,1 +1,31 @@
-Table of contents:
+# Installation
+**To install ChamoParty, download it from the following sources:**<br>
+[Modrinth](https://modrinth.com/plugin/chamoparty)<br>
+[Github](https://github.com/SQD-Studios/ChamoParty/releases)<br>
+
+[**Download NuVotifier**](https://github.com/NuVotifier/NuVotifier/releases)<br>
+> Optionally download [zMenu](https://github.com/Maxlego08/zMenu/releases) (Used in the vote menu) or [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi/versions) (Used for placeholders, used in menu) <br>
+**Move/Upload them to the plugins folder**
+
+_You have successfully installed ChamoParty!_
+
+# Set up the Votifier
+_A detailed guide can be found here: [https://github.com/NuVotifier/NuVotifier/wiki/Setup-Guide#configuring-the-plugin](https://github.com/NuVotifier/NuVotifier/wiki/Setup-Guide#configuring-the-plugin)_<br>
+If the default (tcp) port (8192) is open, you wouldn't need to change it. The voting site of your preference, if they are using the legacy Votifier api, which most do, after creating a server to set up a Votifier, asks the following things: The public key, found in `plugins/(Nu)Votifier/rsa/public.key`, the port found in the NuVotifier config (default 8192), and the server IP, used to connect to the server.
+
+# Configure ChamoParty
+After setting up your Votifier, to configure ChamoParty to your needs, such as a SQL database, go to the config.yml (found in `plugins/ChamoParty/config.yml`). Set up the rewards when they vote (`rewards.(reward number)`) with the following syntax:<br>
+``` YAML
+rewards:
+  1:
+    percent: 10 # The chance of winning reward 1
+    needToBeOnline: false # If player must be online to get rewarded
+    commands:
+      - "eco give %player% 100" # The commands to execute
+#     - "example command"
+    broadcast:
+      - "<white>%player% <gray>just won <green>$100" # A message to broadcast to the entire server
+#     - "More broadcasting, please!"
+```
+
+
