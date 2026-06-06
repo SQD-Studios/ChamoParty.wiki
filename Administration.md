@@ -87,4 +87,11 @@ party:
 . chamoparty.use - Permission for /chamoparty
 - chamoparty.vote Permission for /vote
 
+## Placeholders
+- %chamoparty_votes_recorded% - Returns the current amount of votes in the Vote Party.   
+- %chamoparty_votes_required_party% - Returns the amount of votes left that are needed for a Vote Party to happen.
+- %chamoparty_votes_required_total% - Returns the total amount of votes needed for a Vote Party to happen.
+- %chamoparty_player_votes% - Returns the total amount of votes a player has.
+- %chamoparty_votes_progressbar% - Return a progress bar for the vote party
+
 
