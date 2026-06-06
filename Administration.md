@@ -10,6 +10,8 @@
 
 _You have successfully installed ChamoParty!_
 
+***
+
 # Set up the Votifier
 _A detailed guide can be found here: [https://github.com/NuVotifier/NuVotifier/wiki/Setup-Guide#configuring-the-plugin](https://github.com/NuVotifier/NuVotifier/wiki/Setup-Guide#configuring-the-plugin)_<br>
 If the default (tcp) port (8192) is open, you wouldn't need to change it. The voting site of your preference, if they are using the legacy Votifier api, which most do, after creating a server to set up a Votifier, asks the following things: The public key, found in `plugins/(Nu)Votifier/rsa/public.key`, the port found in the NuVotifier config (default 8192), and the server IP, used to connect to the server.
