@@ -63,4 +63,16 @@ party:
         - "cr give %player% test"
 ```
 
+***
+
+# Commands
+
+- /vote - Open vote inventory
+- /chamoparty - Show needed votes for vote party (aliases: /vp, /voteparty)
+- /chamoparty reload - Reload configuration
+- /chamoparty config - Open ingame configuration
+- /chamoparty version - Show plugin version
+- /chamoparty help - Send commands description and syntax
+- /chamoparty add - Add vote to player
+- /chamoparty startparty - Force launch a Vote Party
 
