@@ -64,8 +64,9 @@ party:
 ```
 
 ***
+# Commands/Perms/Placeholders
 
-# Commands
+## Commands
 
 - /vote - Open vote inventory (Requires zMenu)
 - /chamoparty - Show needed votes for vote party (aliases: /vp, /voteparty)
@@ -75,4 +76,15 @@ party:
 - /chamoparty help - Send commands description and syntax
 - /chamoparty add - Add vote to player
 - /chamoparty startparty - Force launch a Vote Party
+
+## Permissions
+- chamoparty.startparty - Permission for /chamoparty startparty
+- chamoparty.add - Permission for /chamoparty add
+- chamoparty.help - Permission for /chamoparty help
+- chamoparty.version - Permission for /chamoparty version
+- chamoparty.config - Permission for /chamoparty config
+- chamoparty.reload - Permission for /chamoparty reload
+. chamoparty.use - Permission for /chamoparty
+- chamoparty.vote Permission for /vote
+
 
