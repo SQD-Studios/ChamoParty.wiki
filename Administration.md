@@ -5,6 +5,7 @@
 
 [**Download NuVotifier**](https://github.com/NuVotifier/NuVotifier/releases)<br>
 > Optionally download [zMenu](https://github.com/Maxlego08/zMenu/releases) (Used in the vote menu) or [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi/versions) (Used for placeholders, used in menu) <br>
+
 **Move/Upload them to the plugins folder**
 
 _You have successfully installed ChamoParty!_
