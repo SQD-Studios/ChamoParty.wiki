@@ -67,7 +67,7 @@ party:
 
 # Commands
 
-- /vote - Open vote inventory
+- /vote - Open vote inventory (Requires zMenu)
 - /chamoparty - Show needed votes for vote party (aliases: /vp, /voteparty)
 - /chamoparty reload - Reload configuration
 - /chamoparty config - Open ingame configuration
